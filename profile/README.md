@@ -1,4 +1,4 @@
-# Mis Tech
+# SMP Tech
 
 Welcome to **Mis Tech** – Innovating the Future, Together.
 
@@ -48,3 +48,4 @@ For business inquiries, partnerships, or support, reach out at [info@mistech.com
 ---
 
 © 2025 Mis Tech. All rights reserved.
+
