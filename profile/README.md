@@ -1,6 +1,6 @@
 <div align="center">
 
-# parvez dev
+# Parvez Dev
 
 ### AI/ML, FastAPI & Next.js Engineering Hub
 
